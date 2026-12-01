@@ -1,7 +1,7 @@
 {
   "banner": {
     "id": "bf2026",
-    "enabled": true,
+    "enabled": false,
     "image_url": "https://digident-git.github.io/digident-banner/bf202611.gif",
     "url": "https://www.digident.gr/?page_id=4122",
     "title": "",
